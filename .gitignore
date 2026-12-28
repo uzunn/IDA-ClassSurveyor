@@ -1,0 +1,30 @@
+# Local analysis inputs and IDA databases
+/TestData/
+*.idb
+*.i64
+*.id[012]
+*.nam
+*.til
+*.idb.bak
+*.i64.bak
+*.dmp
+*.log
+
+# Local binaries and debug symbols
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+*.exe
+*.pdb
+
+# Python and local tooling
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 248" width="1200" height="248" role="img" aria-labelledby="title desc">
+  <title id="title">IDA ClassSurveyor</title>
+  <desc id="desc">An IDAPython plugin for C++ inheritance, virtual methods and object layouts. The example Button inherits from Widget and Focusable.</desc>
+  <defs>
+    <linearGradient id="canvas" x2="1" y2="0.3">
+      <stop stop-color="#0c1424"/>
+      <stop offset="0.58" stop-color="#12213a"/>
+      <stop offset="1" stop-color="#151831"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#306d80" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#306d80" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="4" r="1.15" fill="#9ab6db" opacity=".36"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop offset=".38" stop-color="black"/>
+      <stop offset=".66" stop-color="white"/>
+    </linearGradient>
+    <mask id="right"><rect width="1200" height="248" fill="url(#fade)"/></mask>
+    <clipPath id="bounds"><rect width="1200" height="248" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect width="1200" height="248" fill="url(#canvas)"/>
+    <ellipse cx="779" cy="0" rx="384" ry="255" fill="url(#halo)"/>
+    <rect width="1200" height="248" fill="url(#grid)" mask="url(#right)"/>
+  </g>
+  <g fill="none" stroke="#66e1ce" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M71 56v7M59 71v-8h24v8"/>
+    <rect x="65" y="45" width="12" height="11" rx="3"/>
+    <rect x="53" y="71" width="12" height="10" rx="3"/>
+    <rect x="77" y="71" width="12" height="10" rx="3"/>
+  </g>
+  <g font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="108" y="70" font-size="18" font-weight="700" letter-spacing="3" fill="#74e4d2">IDAPYTHON PLUGIN</text>
+    <text x="49" y="151" font-size="65" font-weight="700" letter-spacing="-2.3" fill="#f7f9ff">IDA ClassSurveyor</text>
+    <text x="53" y="198" font-size="24" fill="#c0cee4">C++ inheritance, virtual methods and object layouts</text>
+  </g>
+  <g stroke-width="2.5" fill="none">
+    <path d="M788 99v13q0 12 12 12h112" stroke="#62decc"/>
+    <path d="M1036 99v13q0 12-12 12H912" stroke="#bca5ff"/>
+    <path d="M912 124v29" stroke="#ffd080"/>
+    <circle cx="912" cy="124" r="4" stroke="#ffcf7b" fill="#19263c"/>
+  </g>
+  <g stroke-width="2">
+    <rect x="679" y="41" width="218" height="58" rx="11" fill="#10343f" stroke="#62decc"/>
+    <rect x="927" y="41" width="218" height="58" rx="11" fill="#292849" stroke="#bca5ff"/>
+    <rect x="803" y="153" width="218" height="58" rx="11" fill="#392f21" stroke="#ffd080"/>
+  </g>
+  <g text-anchor="middle" font-family="Consolas, Menlo, monospace" font-weight="bold" font-size="22">
+    <text x="788" y="77" fill="#9cf8e6">ui::Widget</text>
+    <text x="1036" y="77" fill="#dbcfff">ui::Focusable</text>
+    <text x="912" y="189" fill="#ffe3a8">ui::Button</text>
+  </g>
+</svg>

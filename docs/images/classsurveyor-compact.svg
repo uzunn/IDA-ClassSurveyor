@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="296" viewBox="0 0 680 296" role="img" aria-labelledby="title desc">
+  <title id="title">IDA ClassSurveyor</title>
+  <desc id="desc">Button inherits from Widget and Focusable.</desc>
+  <defs>
+    <linearGradient id="canvas" x2="1" y2=".4">
+      <stop stop-color="#0c1424"/>
+      <stop offset=".56" stop-color="#172e45"/>
+      <stop offset="1" stop-color="#151831"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="5" r="1.2" fill="#9ab6db" opacity=".23"/>
+    </pattern>
+  </defs>
+  <rect width="680" height="296" rx="20" fill="url(#canvas)"/>
+  <rect width="680" height="296" rx="20" fill="url(#grid)"/>
+  <text x="340" y="72" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="-1.8" fill="#f7f9ff">IDA ClassSurveyor</text>
+  <g stroke-width="3" fill="none">
+    <path d="M196 159v11q0 12 12 12h132" stroke="#62decc"/>
+    <path d="M484 159v11q0 12-12 12H340" stroke="#bca5ff"/>
+    <path d="M340 182v24" stroke="#ffd080"/>
+    <circle cx="340" cy="182" r="4" stroke="#ffcf7b" fill="#19263c"/>
+  </g>
+  <g stroke-width="2.5">
+    <rect x="70" y="101" width="252" height="58" rx="12" fill="#10343f" stroke="#62decc"/>
+    <rect x="358" y="101" width="252" height="58" rx="12" fill="#292849" stroke="#bca5ff"/>
+    <rect x="214" y="206" width="252" height="58" rx="12" fill="#392f21" stroke="#ffd080"/>
+  </g>
+  <g text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="26" font-weight="bold">
+    <text x="196" y="139" fill="#9cf8e6">ui::Widget</text>
+    <text x="484" y="139" fill="#dbcfff">ui::Focusable</text>
+    <text x="340" y="244" fill="#ffe3a8">ui::Button</text>
+  </g>
+</svg>
